@@ -11,6 +11,11 @@
   2. If changes are requested, fix or revert your changes.
 
 # Release Process
+## Restrictions
+1. No releasing on friday after 12pm EST
+2. No releasing on last week of month
+
+## Steps
   1. blah
   2. blah
   3. blah
