@@ -1,0 +1,1 @@
+Guide for setting up AWS CLI
