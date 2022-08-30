@@ -1,5 +1,6 @@
 # PR Process
-1. Make a PR from your branch into the 'Develop' branch
+1. Make a PR from your branch into the 'Develop' branch.
+  - Fill in all required fields in the PR template
 2. Post in #Example-Team-PRs slack channel and tag @Example-Team-Devs
 3. Once approved, Squash and Merge into development
 4. Verify that the deployment is successful.
