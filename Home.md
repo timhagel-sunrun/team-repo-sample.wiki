@@ -1,8 +1,10 @@
+![image](https://user-images.githubusercontent.com/110412257/187543721-54edf708-d955-47f2-b69e-0d1f2bd7b5fb.png)
+
 Welcome to the Example Team wiki!
 
-The example team is primarily responsible for example domain. This domains key focus is on [mission statement]. 
+The Example Team is primarily responsible for the Example Domain. This domain's key focus is on [explain domain purpose]. 
 
-# Example Team Sub Domains
+# Sub Domains
 ## Accounts
 Managing customer's account
 - Billing
