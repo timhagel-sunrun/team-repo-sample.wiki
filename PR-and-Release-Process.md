@@ -19,3 +19,17 @@
   1. blah
   2. blah
   3. blah
+
+# Rolling back changes
+
+- Quick option (force push to previous commit in master)
+- Other option (revert in dev, promote change)
+
+# Hot fix process
+In the event that you need to get a critical bug fix out in production and you are blocked by other changes in the Develop or Release branches...
+
+## Cherry picking a hotfix into production
+Steps for cherry picking fix forward
+
+## Cleanup
+Cleaning up branch once done
