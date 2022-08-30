@@ -2,4 +2,4 @@
 How to get access to aws
 
 # Setup
- - [AWS]
+ - [How to set up AWS CLI](#AWS:-How-to-set-up-AWS-CLI)
