@@ -8,6 +8,11 @@
 - File names should be lowerCamelCase
 - ...
 
+# UX Design
+- [Brand Guidelines](https://brand.sunrun.com/document/8#/responsive-web-design/overview)
+- Figma link to customer team
+- Style library - Material UI
+
 # Data access
 Components should not call APIs or Datastores directly. A data access layer should be build to manage 
 
