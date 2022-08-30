@@ -4,6 +4,11 @@
 The Example Team is primarily responsible for the Example Domain. This domain's key focus is on [explain domain purpose]. 
 
 ## Example Team Sub Domains
+### Platform
+Shared resources between all Example Team sub domains
+- React Native component library
+- Other libraries
+
 ### Accounts
 Managing customer's account
 - Billing
